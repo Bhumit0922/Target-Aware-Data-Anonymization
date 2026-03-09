@@ -1,0 +1,4 @@
+Dataset,Accuracy,F1
+RAW,0.8552,0.5267
+ANON,,
+TA-DA,0.8773,0.6416

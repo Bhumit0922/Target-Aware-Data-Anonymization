@@ -1,0 +1,339 @@
+group_id,age,balance,job,marital,education,housing,loan,default,y,records_represented
+-1,[18-95],[-703-102127],"{admin., blue-collar, entrepreneur, housemaid, management, retired, self-employed, services, student, technician, unemployed, unknown}","{divorced, married, single}","{primary, secondary, tertiary, unknown}","{0, 1}","{0, 1}",{0},"{0, 1}",31712
+8,[21-25],[-352-64],"{admin., blue-collar, services, technician, unemployed, unknown}",{single},"{primary, secondary}",{0},"{0, 1}","{0, 1}","{0, 1}",28
+11,[26-42],[-8019--386],"{admin., blue-collar, management, self-employed, services, technician, unemployed}","{divorced, single}","{primary, secondary}",{0},"{0, 1}","{0, 1}","{0, 1}",32
+12,[26-42],[-378--255],"{admin., blue-collar, housemaid, management, services, technician, unknown}","{divorced, single}","{primary, secondary}",{0},"{0, 1}","{0, 1}",{0},42
+17,[26-31],[-251--20],"{blue-collar, management, services, unemployed}","{divorced, single}","{primary, secondary}",{0},"{0, 1}","{0, 1}","{0, 1}",38
+18,[32-41],[-244--21],"{blue-collar, entrepreneur, retired, self-employed, services, unemployed}","{divorced, single}","{primary, secondary}",{0},"{0, 1}","{0, 1}","{0, 1}",30
+19,[26-40],[-247--23],{technician},"{divorced, single}","{secondary, unknown}",{0},"{0, 1}","{0, 1}",{0},26
+20,[26-42],[-251--23],{admin.},"{divorced, single}",{secondary},{0},"{0, 1}","{0, 1}","{0, 1}",32
+28,[26-29],[-14-11],"{admin., housemaid, management, self-employed, technician, unemployed}","{divorced, single}","{primary, secondary, unknown}",{0},"{0, 1}","{0, 1}","{0, 1}",34
+30,[30-32],[-17-4],"{admin., entrepreneur, management, self-employed, unemployed}","{divorced, single}","{primary, secondary, unknown}",{0},"{0, 1}","{0, 1}","{0, 1}",26
+31,[30-32],[-5-11],{technician},"{divorced, single}",{secondary},{0},"{0, 1}","{0, 1}","{0, 1}",42
+32,[26-32],[-10-9],{services},"{divorced, single}","{secondary, unknown}",{0},"{0, 1}","{0, 1}",{0},26
+34,[33-35],[-17-10],"{admin., entrepreneur, management, services, technician, unemployed, unknown}","{divorced, single}","{primary, secondary, unknown}",{0},"{0, 1}","{0, 1}",{0},56
+36,[36-37],[-18-11],"{admin., entrepreneur, housemaid, management, services, technician, unemployed}","{divorced, single}","{primary, secondary}",{0},"{0, 1}","{0, 1}","{0, 1}",34
+38,[38-42],[-17-10],"{admin., entrepreneur, housemaid, management, retired, self-employed, services, unemployed, unknown}","{divorced, single}","{primary, secondary, unknown}",{0},"{0, 1}","{0, 1}",{0},38
+39,[38-42],[-15-8],{technician},"{divorced, single}",{secondary},{0},"{0, 1}","{0, 1}","{0, 1}",27
+41,[26-34],[-15-10],{blue-collar},"{divorced, single}","{primary, secondary}",{0},"{0, 1}","{0, 1}","{0, 1}",32
+42,[35-42],[-12-10],{blue-collar},"{divorced, single}","{primary, secondary, unknown}",{0},"{0, 1}","{0, 1}","{0, 1}",30
+43,[26-42],[12-19],"{admin., blue-collar, entrepreneur, management, self-employed, services, technician, unemployed}","{divorced, single}","{primary, secondary, unknown}",{0},"{0, 1}","{0, 1}","{0, 1}",49
+47,[31-42],[20-39],"{admin., blue-collar, entrepreneur, housemaid, management, self-employed, services, technician}","{divorced, single}","{primary, secondary, unknown}",{0},"{0, 1}","{0, 1}",{0},64
+50,[34-42],[40-56],"{admin., blue-collar, management, retired, self-employed, services, technician, unemployed}","{divorced, single}","{primary, secondary, unknown}",{0},"{0, 1}","{0, 1}","{0, 1}",42
+51,[26-42],[57-65],"{admin., blue-collar, management, retired, services, technician, unknown}","{divorced, single}","{primary, secondary, unknown}",{0},"{0, 1}","{0, 1}","{0, 1}",25
+56,[43-46],[-852-0],"{admin., blue-collar, entrepreneur, housemaid, management, self-employed, unemployed, unknown}","{divorced, single}","{primary, secondary, unknown}",{0},"{0, 1}","{0, 1}","{0, 1}",41
+57,[43-46],[1-63],"{admin., blue-collar, entrepreneur, housemaid, management, retired, self-employed, unemployed, unknown}","{divorced, single}","{primary, secondary, unknown}",{0},"{0, 1}","{0, 1}","{0, 1}",26
+58,[43-46],[-414-65],{technician},"{divorced, single}","{primary, secondary, unknown}",{0},"{0, 1}","{0, 1}","{0, 1}",36
+61,[47-53],[-896--2],"{admin., blue-collar, entrepreneur, housemaid, retired, technician}","{divorced, single}","{primary, secondary, unknown}",{0},"{0, 1}","{0, 1}",{0},44
+62,[54-60],[-609--1],"{admin., blue-collar, entrepreneur, retired, technician, unemployed}","{divorced, single}","{primary, secondary}",{0},"{0, 1}","{0, 1}","{0, 1}",30
+68,[47-51],[7-63],"{admin., blue-collar, entrepreneur, housemaid, management, self-employed, technician, unemployed}","{divorced, single}","{primary, secondary}",{0},{0},"{0, 1}","{0, 1}",27
+71,[52-60],[0-45],"{admin., entrepreneur, housemaid, management, self-employed, technician, unemployed}","{divorced, single}",{secondary},{0},{0},"{0, 1}","{0, 1}",38
+72,[47-60],[0-48],"{admin., blue-collar, entrepreneur, housemaid, management, technician, unemployed}","{divorced, single}","{primary, secondary, unknown}",{0},{1},"{0, 1}",{0},26
+73,[47-60],[0-63],{retired},"{divorced, single}","{primary, secondary}",{0},"{0, 1}","{0, 1}","{0, 1}",26
+74,[43-60],[-688-65],{services},"{divorced, single}","{primary, secondary, unknown}",{0},"{0, 1}","{0, 1}","{0, 1}",46
+79,[21-60],[-1085--363],"{admin., blue-collar, entrepreneur, retired, services, technician, unemployed}",{married},"{primary, unknown}",{0},"{0, 1}","{0, 1}","{0, 1}",25
+83,[27-39],[-238-2],"{admin., entrepreneur, housemaid, management, self-employed, services, technician, unemployed, unknown}",{married},"{primary, unknown}",{0},"{0, 1}","{0, 1}","{0, 1}",40
+84,[40-44],[-227-1],"{admin., entrepreneur, housemaid, management, self-employed, services, technician, unemployed}",{married},"{primary, unknown}",{0},"{0, 1}","{0, 1}","{0, 1}",25
+86,[45-55],[-322-2],"{admin., entrepreneur, housemaid, management, retired, self-employed, services, technician, unemployed, unknown}",{married},"{primary, unknown}",{0},"{0, 1}","{0, 1}",{0},82
+88,[56-58],[-346-2],"{admin., entrepreneur, housemaid, management, retired, self-employed, services, technician, unemployed, unknown}",{married},"{primary, unknown}",{0},"{0, 1}","{0, 1}","{0, 1}",46
+89,[59-60],[-182-0],"{admin., entrepreneur, housemaid, management, retired, services, technician, unemployed}",{married},"{primary, unknown}",{0},"{0, 1}","{0, 1}","{0, 1}",37
+90,[23-60],[-354-2],{blue-collar},{married},"{primary, unknown}",{0},"{0, 1}","{0, 1}",{0},148
+92,[26-60],[6-65],"{admin., blue-collar, entrepreneur, housemaid, management, retired, self-employed, services, technician, unemployed, unknown}",{married},"{primary, unknown}",{0},"{0, 1}","{0, 1}",{0},192
+99,[25-39],[-932--191],"{admin., blue-collar, entrepreneur, housemaid, management, retired, self-employed, services, technician, unemployed}",{married},{secondary},{0},"{0, 1}","{0, 1}",{0},61
+100,[40-45],[-1545--194],"{admin., blue-collar, entrepreneur, management, self-employed, services, technician, unemployed}",{married},{secondary},{0},"{0, 1}","{0, 1}","{0, 1}",39
+102,[26-45],[-190--119],"{admin., blue-collar, entrepreneur, management, self-employed, services, technician, unemployed}",{married},{secondary},{0},"{0, 1}","{0, 1}","{0, 1}",29
+104,[25-45],[-116--1],"{admin., blue-collar, entrepreneur, management, self-employed, services, technician, unemployed}",{married},{secondary},{0},"{0, 1}","{0, 1}",{0},60
+111,[26-33],[0-3],"{housemaid, management, self-employed, services, technician, unemployed, unknown}",{married},{secondary},{0},{0},"{0, 1}","{0, 1}",39
+112,[34-35],[0-2],"{housemaid, management, self-employed, services, technician}",{married},{secondary},{0},{0},"{0, 1}","{0, 1}",25
+113,[36-38],[0-3],"{entrepreneur, housemaid, management, services, technician, unemployed}",{married},{secondary},{0},{0},"{0, 1}","{0, 1}",25
+115,[39-42],[0-3],"{entrepreneur, housemaid, management, self-employed, services, technician, unemployed}",{married},{secondary},{0},{0},"{0, 1}",{0},46
+117,[27-45],[0-2],"{entrepreneur, housemaid, management, self-employed, services, technician, unemployed}",{married},{secondary},{0},{1},"{0, 1}",{0},35
+118,[24-45],[0-3],{blue-collar},{married},{secondary},{0},"{0, 1}","{0, 1}","{0, 1}",52
+120,[26-37],[0-0],{admin.},{married},{secondary},{0},"{0, 1}","{0, 1}","{0, 1}",26
+121,[38-45],[0-2],{admin.},{married},{secondary},{0},"{0, 1}","{0, 1}","{0, 1}",26
+122,[24-45],[4-7],"{admin., blue-collar, housemaid, management, self-employed, services, technician, unemployed}",{married},{secondary},{0},"{0, 1}","{0, 1}","{0, 1}",25
+123,[26-45],[8-29],"{admin., blue-collar, entrepreneur, housemaid, management, retired, self-employed, services, technician, unemployed}",{married},{secondary},{0},"{0, 1}","{0, 1}",{0},88
+126,[24-45],[30-34],"{admin., blue-collar, entrepreneur, management, self-employed, services, technician}",{married},{secondary},{0},"{0, 1}","{0, 1}","{0, 1}",27
+135,[47-53],[-1415--9],"{admin., blue-collar, retired, technician, unemployed, unknown}",{married},{secondary},{0},{0},"{0, 1}",{0},30
+138,[47-49],[-1-0],"{admin., blue-collar, entrepreneur, housemaid, management, self-employed, technician, unemployed, unknown}",{married},{secondary},{0},{0},"{0, 1}","{0, 1}",43
+139,[50-53],[-8-0],"{admin., blue-collar, entrepreneur, housemaid, management, retired, technician, unemployed, unknown}",{married},{secondary},{0},{0},"{0, 1}","{0, 1}",41
+141,[47-53],[1-17],"{admin., blue-collar, housemaid, management, self-employed, technician, unemployed, unknown}",{married},{secondary},{0},{0},"{0, 1}",{0},25
+144,[54-56],[-630-65],"{admin., blue-collar, entrepreneur, housemaid, management, retired, self-employed, technician, unemployed}",{married},{secondary},{0},{0},"{0, 1}","{0, 1}",60
+148,[59-59],[-1246-56],"{admin., blue-collar, housemaid, management, retired, self-employed, technician, unemployed}",{married},{secondary},{0},{0},"{0, 1}","{0, 1}",30
+149,[60-60],[-410-40],"{admin., blue-collar, housemaid, management, retired, self-employed, technician}",{married},{secondary},{0},{0},"{0, 1}","{0, 1}",30
+153,[46-51],[-2082--3],"{admin., blue-collar, entrepreneur, management, retired, self-employed, technician, unemployed}",{married},{secondary},{0},{1},"{0, 1}","{0, 1}",28
+154,[46-51],[0-61],"{admin., blue-collar, entrepreneur, management, retired, self-employed, technician}",{married},{secondary},{0},{1},"{0, 1}","{0, 1}",34
+155,[52-54],[-1601-60],"{admin., blue-collar, entrepreneur, housemaid, management, retired, self-employed, technician}",{married},{secondary},{0},{1},"{0, 1}","{0, 1}",27
+156,[55-60],[-1336-65],"{admin., blue-collar, entrepreneur, management, retired, self-employed, technician, unemployed}",{married},{secondary},{0},{1},"{0, 1}",{0},41
+158,[46-60],[-1136-0],{services},{married},{secondary},{0},"{0, 1}","{0, 1}",{0},41
+161,[29-59],[-6847--526],"{admin., entrepreneur, management, retired, services, technician}","{divorced, married, single}",{tertiary},{0},"{0, 1}","{0, 1}",{0},40
+167,[28-52],[-525--123],"{admin., blue-collar, entrepreneur, services, technician}","{married, single}",{tertiary},{0},"{0, 1}","{0, 1}","{0, 1}",26
+170,[23-33],[-111-0],"{admin., blue-collar, entrepreneur, housemaid, services, technician, unemployed, unknown}","{married, single}",{tertiary},{0},{0},"{0, 1}","{0, 1}",46
+173,[34-51],[-49-0],"{admin., entrepreneur, housemaid, services, unemployed, unknown}","{married, single}",{tertiary},{0},{0},"{0, 1}","{0, 1}",46
+174,[34-51],[-6-0],{technician},"{married, single}",{tertiary},{0},{0},"{0, 1}","{0, 1}",47
+175,[52-60],[-91-0],"{blue-collar, entrepreneur, housemaid, retired, services, technician, unemployed, unknown}","{married, single}",{tertiary},{0},{0},"{0, 1}","{0, 1}",35
+176,[26-59],[-104-0],"{admin., entrepreneur, housemaid, services, technician, unemployed}","{married, single}",{tertiary},{0},{1},"{0, 1}","{0, 1}",25
+177,[25-58],[-341-0],{self-employed},"{married, single}",{tertiary},{0},"{0, 1}","{0, 1}","{0, 1}",31
+179,[25-60],[1-11],"{admin., entrepreneur, housemaid, retired, self-employed, services, technician, unemployed, unknown}","{married, single}",{tertiary},{0},"{0, 1}","{0, 1}",{0},54
+181,[21-30],[12-61],"{admin., entrepreneur, housemaid, self-employed, services, technician, unemployed}","{married, single}",{tertiary},{0},"{0, 1}","{0, 1}","{0, 1}",32
+183,[31-56],[13-25],"{admin., blue-collar, entrepreneur, retired, self-employed, services, technician}","{married, single}",{tertiary},{0},"{0, 1}","{0, 1}",{0},33
+185,[31-60],[27-65],"{admin., blue-collar, entrepreneur, housemaid, retired, self-employed, services, unemployed}","{married, single}",{tertiary},{0},"{0, 1}","{0, 1}","{0, 1}",42
+186,[31-57],[26-63],{technician},"{married, single}",{tertiary},{0},"{0, 1}","{0, 1}","{0, 1}",39
+188,[26-46],[-363-60],"{admin., entrepreneur, retired, self-employed, technician, unemployed}",{divorced},{tertiary},{0},"{0, 1}","{0, 1}","{0, 1}",32
+189,[47-60],[-361-64],"{admin., entrepreneur, housemaid, retired, self-employed, technician, unemployed}",{divorced},{tertiary},{0},"{0, 1}","{0, 1}","{0, 1}",29
+194,[26-32],[-513-30],{management},"{divorced, married}",{tertiary},{0},"{0, 1}","{0, 1}",{0},44
+195,[33-34],[-336-32],{management},"{divorced, married}",{tertiary},{0},"{0, 1}","{0, 1}","{0, 1}",33
+198,[24-30],[-223-5],{management},{single},{tertiary},{0},"{0, 1}","{0, 1}","{0, 1}",35
+200,[31-32],[-446-4],{management},{single},{tertiary},{0},{0},"{0, 1}","{0, 1}",32
+201,[33-34],[-359-5],{management},{single},{tertiary},{0},"{0, 1}","{0, 1}","{0, 1}",32
+202,[25-34],[7-35],{management},{single},{tertiary},{0},"{0, 1}","{0, 1}","{0, 1}",40
+205,[35-36],[-324-29],{management},"{divorced, single}",{tertiary},{0},"{0, 1}","{0, 1}","{0, 1}",30
+209,[37-42],[-259-1],{management},"{divorced, single}",{tertiary},{0},"{0, 1}","{0, 1}","{0, 1}",32
+210,[43-46],[-410-1],{management},"{divorced, single}",{tertiary},{0},"{0, 1}","{0, 1}","{0, 1}",27
+212,[47-53],[-299-0],{management},"{divorced, single}",{tertiary},{0},"{0, 1}","{0, 1}",{0},31
+213,[54-60],[-350-0],{management},"{divorced, single}",{tertiary},{0},"{0, 1}","{0, 1}","{0, 1}",27
+214,[37-60],[3-31],{management},"{divorced, single}",{tertiary},{0},"{0, 1}","{0, 1}",{0},32
+217,[35-60],[-499--108],{management},{married},{tertiary},{0},"{0, 1}","{0, 1}","{0, 1}",25
+218,[35-56],[-94--1],{management},{married},{tertiary},{0},"{0, 1}","{0, 1}",{0},30
+224,[35-37],[0-11],{management},{married},{tertiary},{0},"{0, 1}","{0, 1}","{0, 1}",34
+225,[38-41],[0-15],{management},{married},{tertiary},{0},"{0, 1}","{0, 1}","{0, 1}",32
+226,[42-45],[0-10],{management},{married},{tertiary},{0},"{0, 1}","{0, 1}","{0, 1}",44
+227,[46-49],[0-15],{management},{married},{tertiary},{0},"{0, 1}","{0, 1}","{0, 1}",36
+229,[50-54],[0-15],{management},{married},{tertiary},{0},"{0, 1}","{0, 1}","{0, 1}",40
+234,[26-37],[36-47],{management},"{divorced, married, single}",{tertiary},{0},"{0, 1}","{0, 1}","{0, 1}",31
+235,[26-37],[48-64],{management},"{divorced, married, single}",{tertiary},{0},"{0, 1}","{0, 1}","{0, 1}",33
+237,[38-59],[36-45],{management},"{divorced, married, single}",{tertiary},{0},"{0, 1}","{0, 1}","{0, 1}",26
+238,[38-59],[46-64],{management},"{divorced, married, single}",{tertiary},{0},"{0, 1}","{0, 1}","{0, 1}",33
+242,[18-39],[25-64],{student},"{married, single}","{primary, secondary, unknown}",{0},"{0, 1}","{0, 1}","{0, 1}",26
+243,[23-37],[-380-64],{student},"{divorced, married, single}",{tertiary},{0},"{0, 1}","{0, 1}","{0, 1}",30
+285,[26-29],[73-4311],{admin.},"{divorced, married}","{secondary, tertiary, unknown}",{0},{0},"{0, 1}","{0, 1}",38
+292,[26-29],[67-113],"{admin., blue-collar, housemaid, management, self-employed, services, technician, unemployed}",{single},"{primary, secondary, unknown}",{0},{0},"{0, 1}","{0, 1}",29
+341,[21-26],[104-2363],"{admin., blue-collar, entrepreneur, housemaid, management, self-employed, student, technician, unemployed}","{divorced, married, single}","{primary, tertiary, unknown}",{0},{1},"{0, 1}","{0, 1}",31
+343,[24-26],[68-223],"{admin., blue-collar, services, technician}","{divorced, married, single}",{secondary},{0},{1},"{0, 1}","{0, 1}",29
+346,[27-29],[81-5262],"{admin., blue-collar, entrepreneur, management, self-employed, services, technician, unemployed}","{married, single}","{primary, tertiary, unknown}",{0},{1},"{0, 1}",{0},51
+348,[27-27],[77-3529],"{admin., blue-collar, services, technician}","{divorced, married, single}",{secondary},{0},{1},"{0, 1}",{0},29
+365,[30-34],[66-132],"{blue-collar, entrepreneur, management, self-employed, services, technician, unknown}","{divorced, married}",{secondary},{0},{0},"{0, 1}","{0, 1}",25
+366,[30-34],[66-130],"{blue-collar, housemaid, management, services, student, technician}",{single},{secondary},{0},{0},"{0, 1}","{0, 1}",33
+375,[30-32],[390-735],"{blue-collar, entrepreneur, housemaid, self-employed, services, student}","{divorced, married, single}",{secondary},{0},{0},"{0, 1}","{0, 1}",46
+381,[30-34],[198-475],{technician},"{divorced, single}",{secondary},{0},{0},"{0, 1}",{0},47
+395,[38-39],[124-276],"{blue-collar, entrepreneur, housemaid, management, self-employed, services, student, technician}","{divorced, married, single}",{secondary},{0},{0},"{0, 1}","{0, 1}",41
+398,[35-39],[318-394],"{blue-collar, management, self-employed, services, technician}","{divorced, married, single}",{secondary},{0},{0},"{0, 1}","{0, 1}",44
+402,[35-39],[652-733],"{blue-collar, entrepreneur, housemaid, management, self-employed, services, student, technician}","{divorced, married, single}",{secondary},{0},{0},"{0, 1}",{0},30
+410,[40-42],[68-239],"{blue-collar, housemaid, management, retired, self-employed, services, unknown}","{married, single}","{secondary, unknown}",{0},{0},"{0, 1}","{0, 1}",34
+412,[43-59],[68-247],"{blue-collar, entrepreneur, housemaid, management, retired, self-employed, services, student, unknown}","{married, single}",{unknown},{0},{0},"{0, 1}","{0, 1}",35
+414,[43-59],[66-145],"{blue-collar, entrepreneur, housemaid, management, retired, self-employed, services, unknown}","{married, single}",{secondary},{0},{0},"{0, 1}",{0},84
+416,[43-59],[149-196],"{blue-collar, entrepreneur, housemaid, management, retired, self-employed, services}","{married, single}",{secondary},{0},{0},"{0, 1}","{0, 1}",42
+438,[44-49],[286-318],"{entrepreneur, housemaid, management, self-employed, services, technician, unknown}","{divorced, married, single}","{secondary, unknown}",{0},{0},"{0, 1}","{0, 1}",30
+443,[44-52],[253-388],{blue-collar},"{divorced, married, single}","{secondary, unknown}",{0},{0},"{0, 1}","{0, 1}",25
+449,[40-57],[389-412],"{blue-collar, entrepreneur, management, self-employed, services, technician, unknown}","{divorced, married, single}","{secondary, unknown}",{0},{0},"{0, 1}","{0, 1}",26
+450,[40-58],[413-445],"{blue-collar, entrepreneur, housemaid, management, retired, self-employed, services, technician, unknown}","{divorced, married, single}","{secondary, unknown}",{0},{0},"{0, 1}",{0},45
+565,[48-59],[1989-2396],"{entrepreneur, management, retired, services, unknown}","{married, single}","{secondary, unknown}",{0},{0},"{0, 1}","{0, 1}",26
+626,[37-42],[67-176],{admin.},"{divorced, married, single}",{secondary},{0},{0},"{0, 1}","{0, 1}",25
+632,[30-42],[557-728],{admin.},"{divorced, married, single}","{secondary, unknown}",{0},{0},"{0, 1}","{0, 1}",35
+679,[44-60],[69-88],"{management, retired, technician}","{divorced, married, single}",{tertiary},{0},{0},"{0, 1}","{0, 1}",27
+690,[30-54],[144-153],"{admin., management, self-employed, student, technician}","{divorced, married, single}",{tertiary},{0},{0},"{0, 1}","{0, 1}",41
+761,[32-38],[520-577],{management},"{divorced, married, single}",{tertiary},{0},{0},"{0, 1}","{0, 1}",32
+762,[32-38],[579-630],{management},"{divorced, married, single}",{tertiary},{0},{0},"{0, 1}","{0, 1}",31
+763,[39-51],[520-629],{management},"{divorced, married, single}",{tertiary},{0},{0},"{0, 1}","{0, 1}",38
+796,[30-31],[1159-1377],"{management, self-employed, technician, unemployed}","{divorced, married, single}",{tertiary},{0},{0},"{0, 1}","{0, 1}",25
+943,[37-50],[315-406],"{blue-collar, entrepreneur, housemaid, management, self-employed, services}","{divorced, married, single}",{primary},{0},{0},"{0, 1}",{0},46
+945,[37-50],[562-835],"{admin., blue-collar, entrepreneur, housemaid, management, self-employed, services, technician, unknown}","{divorced, married, single}",{primary},{0},{0},"{0, 1}",{0},76
+948,[37-50],[1073-1401],"{admin., blue-collar, entrepreneur, housemaid, retired, self-employed, services, technician}","{divorced, married, single}",{primary},{0},{0},"{0, 1}","{0, 1}",43
+972,[53-60],[871-1111],"{admin., blue-collar, entrepreneur, housemaid, management, retired, services, unknown}","{married, single}",{primary},{0},{0},"{0, 1}",{0},34
+974,[53-60],[588-1420],"{admin., blue-collar, housemaid, retired, services}",{divorced},{primary},{0},{0},"{0, 1}","{0, 1}",32
+1005,[30-60],[66-101],"{admin., blue-collar, entrepreneur, housemaid, management, retired, self-employed, services, technician, unemployed}","{divorced, married, single}","{primary, secondary, unknown}",{0},{1},"{0, 1}",{0},84
+1013,[30-54],[237-324],"{admin., blue-collar, entrepreneur, management, services, technician}","{divorced, single}","{primary, secondary, unknown}",{0},{1},"{0, 1}","{0, 1}",30
+1018,[41-47],[105-219],"{admin., blue-collar, entrepreneur, housemaid, management, retired, services, technician, unemployed}",{married},"{primary, secondary}",{0},{1},"{0, 1}","{0, 1}",25
+1020,[30-54],[221-320],"{admin., blue-collar, entrepreneur, housemaid, management, retired, self-employed, services, technician, unemployed}",{married},"{primary, secondary}",{0},{1},"{0, 1}",{0},55
+1022,[55-60],[109-353],"{admin., blue-collar, housemaid, management, retired, services, technician}","{divorced, married, single}","{primary, secondary, unknown}",{0},{1},"{0, 1}",{0},64
+1025,[30-36],[66-319],"{admin., entrepreneur, management, self-employed, technician}","{divorced, single}",{tertiary},{0},{1},"{0, 1}","{0, 1}",27
+1026,[31-36],[69-354],"{admin., entrepreneur, management, self-employed, technician, unemployed}",{married},{tertiary},{0},{1},"{0, 1}","{0, 1}",29
+1029,[37-60],[158-359],"{blue-collar, entrepreneur, management, retired, self-employed, technician, unemployed}","{divorced, married, single}",{tertiary},{0},{1},"{0, 1}","{0, 1}",48
+1049,[34-48],[719-1059],"{admin., blue-collar, entrepreneur, management, services, technician}","{divorced, married, single}","{primary, tertiary, unknown}",{0},{1},"{0, 1}","{0, 1}",44
+1053,[34-48],[1374-2032],"{blue-collar, entrepreneur, housemaid, management, retired, technician, unemployed}","{divorced, married, single}","{primary, tertiary, unknown}",{0},{1},"{0, 1}","{0, 1}",31
+1058,[57-60],[566-27069],"{blue-collar, entrepreneur, housemaid, retired, self-employed, technician}","{divorced, married, single}","{primary, tertiary, unknown}",{0},{1},"{0, 1}","{0, 1}",43
+1060,[49-59],[561-1726],{management},"{divorced, married, single}","{primary, tertiary, unknown}",{0},{1},"{0, 1}","{0, 1}",29
+1068,[30-60],[610-753],"{admin., entrepreneur, housemaid, management, retired, self-employed, services, technician, unemployed}","{divorced, married, single}",{secondary},{0},{1},"{0, 1}",{0},48
+1069,[30-58],[530-737],{blue-collar},"{divorced, married, single}",{secondary},{0},{1},"{0, 1}","{0, 1}",29
+1072,[51-60],[771-1004],"{admin., blue-collar, entrepreneur, management, retired, self-employed, services, technician}","{divorced, married, single}",{secondary},{0},{1},"{0, 1}","{0, 1}",25
+1165,[24-60],[-2604--639],"{admin., blue-collar, entrepreneur, retired, services, technician, unemployed}","{divorced, single}","{primary, secondary, unknown}",{1},{0},"{0, 1}","{0, 1}",42
+1166,[23-53],[-2093--639],"{admin., blue-collar, entrepreneur, housemaid, management, retired, services, technician}","{divorced, single}","{primary, secondary}",{1},{1},"{0, 1}","{0, 1}",28
+1168,[23-55],[-637--529],"{admin., blue-collar, entrepreneur, housemaid, management, self-employed, services, technician}","{divorced, single}","{primary, secondary, unknown}",{1},"{0, 1}","{0, 1}",{0},49
+1172,[23-52],[-528--487],"{admin., blue-collar, management, services, technician, unemployed}","{divorced, single}","{primary, secondary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",26
+1174,[24-59],[-482--421],"{admin., blue-collar, management, self-employed, services, technician}","{divorced, single}","{primary, secondary, unknown}",{1},"{0, 1}","{0, 1}",{0},52
+1179,[24-42],[-416--369],"{blue-collar, management, self-employed, services, technician}","{divorced, single}","{primary, secondary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",25
+1180,[20-41],[-368--308],"{blue-collar, services, student, technician, unemployed}","{divorced, single}","{primary, secondary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",29
+1181,[23-42],[-306--278],"{blue-collar, services, technician, unemployed, unknown}","{divorced, single}","{primary, secondary, unknown}",{1},"{0, 1}","{0, 1}",{0},30
+1182,[43-58],[-415--287],"{blue-collar, management, retired, services, technician}","{divorced, single}","{primary, secondary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",25
+1186,[21-49],[-277--258],"{admin., blue-collar, entrepreneur, management, retired, services, technician}","{divorced, single}","{primary, secondary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",38
+1187,[24-51],[-257--239],"{admin., blue-collar, management, services, technician, unemployed}","{divorced, single}","{primary, secondary}",{1},"{0, 1}","{0, 1}","{0, 1}",25
+1190,[23-52],[-237--205],"{admin., management, retired, services, technician, unemployed}","{divorced, single}","{primary, secondary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",37
+1191,[23-56],[-238--204],{blue-collar},"{divorced, single}","{primary, secondary}",{1},"{0, 1}","{0, 1}",{0},26
+1192,[22-52],[-203--184],"{admin., blue-collar, management, services, technician, unemployed}","{divorced, single}","{primary, secondary}",{1},"{0, 1}","{0, 1}","{0, 1}",33
+1195,[22-31],[-182--133],"{admin., blue-collar, self-employed, services, technician}",{single},"{primary, secondary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",27
+1196,[32-60],[-183--129],"{admin., blue-collar, entrepreneur, housemaid, management, retired, self-employed, services, technician}","{divorced, single}","{primary, secondary, unknown}",{1},"{0, 1}","{0, 1}",{0},61
+1200,[23-54],[-127--109],"{admin., blue-collar, housemaid, management, services, student, technician, unemployed}","{divorced, single}","{primary, secondary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",38
+1203,[20-43],[-108--55],"{admin., blue-collar, entrepreneur, management, services, student, technician, unemployed}","{divorced, single}","{primary, secondary, unknown}",{1},"{0, 1}","{0, 1}",{0},84
+1206,[22-60],[-54--40],"{admin., blue-collar, management, retired, services, student, technician, unemployed}","{divorced, single}","{primary, secondary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",35
+1212,[21-31],[-37--3],"{admin., blue-collar, services, technician, unemployed}","{divorced, single}","{primary, secondary, unknown}",{1},{0},"{0, 1}","{0, 1}",26
+1214,[22-31],[0-76],"{admin., blue-collar, entrepreneur, housemaid, management, services, technician, unemployed, unknown}","{divorced, single}","{primary, unknown}",{1},{0},"{0, 1}","{0, 1}",41
+1218,[22-31],[0-3],"{blue-collar, entrepreneur, housemaid, management, self-employed, services, student, technician, unemployed}","{divorced, single}",{secondary},{1},{0},"{0, 1}",{0},93
+1221,[23-31],[4-21],"{management, services, student, technician, unemployed}","{divorced, single}",{secondary},{1},{0},"{0, 1}","{0, 1}",25
+1222,[22-31],[23-53],"{housemaid, self-employed, services, student, technician}","{divorced, single}",{secondary},{1},{0},"{0, 1}","{0, 1}",35
+1223,[23-31],[4-53],{blue-collar},"{divorced, single}",{secondary},{1},{0},"{0, 1}",{0},33
+1224,[20-31],[54-76],"{blue-collar, entrepreneur, services, student, technician}","{divorced, single}",{secondary},{1},{0},"{0, 1}","{0, 1}",27
+1226,[20-27],[-1-76],{admin.},"{divorced, single}",{secondary},{1},{0},"{0, 1}",{0},26
+1228,[22-31],[-39-70],"{admin., blue-collar, entrepreneur, management, services, technician}","{divorced, single}","{primary, secondary, unknown}",{1},{1},"{0, 1}","{0, 1}",49
+1230,[32-34],[-38-1],"{admin., blue-collar, entrepreneur, housemaid, management, self-employed, services, technician, unemployed}","{divorced, single}","{primary, secondary}",{1},"{0, 1}","{0, 1}",{0},69
+1232,[32-32],[2-75],"{admin., blue-collar, management, self-employed, services, technician}","{divorced, single}","{primary, secondary}",{1},"{0, 1}","{0, 1}",{0},41
+1234,[33-34],[2-20],"{admin., blue-collar, management, self-employed, services, technician, unemployed}","{divorced, single}","{primary, secondary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",26
+1238,[35-39],[-5-64],"{admin., blue-collar, management, services, student, technician, unemployed}","{divorced, single}","{primary, unknown}",{1},{0},"{0, 1}","{0, 1}",35
+1248,[35-39],[-37-74],"{admin., blue-collar, housemaid, management, self-employed, services, technician}","{divorced, single}","{primary, secondary, unknown}",{1},{1},"{0, 1}","{0, 1}",35
+1252,[40-40],[-21-75],"{admin., blue-collar, housemaid, services, unemployed}","{divorced, single}","{primary, secondary, unknown}",{1},"{0, 1}","{0, 1}",{0},25
+1257,[41-50],[-35-22],{blue-collar},"{divorced, single}","{primary, secondary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",36
+1262,[51-60],[-19-36],"{admin., blue-collar, entrepreneur, retired, self-employed, services, unemployed}","{divorced, single}","{primary, secondary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",50
+1263,[51-60],[37-75],"{admin., blue-collar, entrepreneur, retired, services}","{divorced, single}","{primary, secondary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",29
+1264,[41-60],[-39-71],{management},"{divorced, single}","{primary, secondary, unknown}",{1},"{0, 1}","{0, 1}",{0},29
+1265,[40-58],[-39-75],{technician},"{divorced, single}","{primary, secondary, unknown}",{1},"{0, 1}","{0, 1}",{0},70
+1266,[24-60],[77-81],"{admin., blue-collar, entrepreneur, management, retired, self-employed, services, student, technician, unemployed}","{divorced, single}","{primary, secondary, unknown}",{1},"{0, 1}","{0, 1}",{0},45
+1273,[22-31],[100-117],"{admin., entrepreneur, management, services, student, technician}","{divorced, single}","{primary, secondary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",28
+1274,[32-40],[100-117],"{admin., housemaid, management, retired, self-employed, services, technician}","{divorced, single}","{primary, secondary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",29
+1276,[22-60],[87-117],{blue-collar},"{divorced, single}","{primary, secondary, unknown}",{1},"{0, 1}","{0, 1}",{0},72
+1295,[20-23],[145-500],"{blue-collar, management, services, technician}",{single},"{primary, secondary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",29
+1305,[24-30],[237-272],"{blue-collar, entrepreneur, management, self-employed, technician, unemployed}","{divorced, single}",{secondary},{1},"{0, 1}","{0, 1}","{0, 1}",25
+1314,[30-30],[292-518],"{blue-collar, entrepreneur, management, self-employed, technician, unemployed}","{divorced, single}","{secondary, unknown}",{1},"{0, 1}","{0, 1}",{0},29
+1335,[22-27],[528-1157],{admin.},{single},"{primary, secondary}",{1},"{0, 1}","{0, 1}",{0},34
+1372,[31-34],[317-381],"{admin., blue-collar, entrepreneur, self-employed, services, student, technician, unemployed}","{divorced, single}","{primary, secondary, unknown}",{1},"{0, 1}","{0, 1}",{0},65
+1393,[32-32],[557-811],"{admin., blue-collar, services, unemployed}","{divorced, single}","{primary, secondary}",{1},{0},"{0, 1}","{0, 1}",28
+1425,[35-42],[141-450],"{admin., blue-collar, entrepreneur, services, technician, unemployed}",{divorced},{secondary},{1},{1},"{0, 1}","{0, 1}",25
+1428,[43-47],[295-449],"{admin., blue-collar, entrepreneur, management, services, technician, unemployed}",{divorced},"{secondary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",39
+1429,[35-47],[138-471],"{admin., blue-collar, services, unemployed}",{divorced},{primary},{1},"{0, 1}","{0, 1}","{0, 1}",33
+1457,[35-46],[654-686],"{admin., blue-collar, services, technician}","{divorced, single}","{primary, secondary}",{1},"{0, 1}","{0, 1}",{0},26
+1481,[35-44],[904-982],"{admin., blue-collar, entrepreneur, management, services, technician, unemployed}","{divorced, single}",{secondary},{1},"{0, 1}","{0, 1}","{0, 1}",25
+1489,[41-44],[985-1147],"{admin., blue-collar, entrepreneur, management, services, technician}","{divorced, single}",{secondary},{1},"{0, 1}","{0, 1}","{0, 1}",25
+1523,[54-60],[119-337],"{admin., blue-collar, management, retired, self-employed, technician, unemployed}","{divorced, single}",{secondary},{1},"{0, 1}","{0, 1}","{0, 1}",32
+1528,[48-51],[432-10834],"{admin., blue-collar, entrepreneur, management, retired, self-employed, technician, unemployed}",{divorced},"{primary, secondary, unknown}",{1},"{0, 1}","{0, 1}",{0},78
+1555,[26-33],[-1206--127],"{admin., blue-collar, management, services, student, technician, unemployed}","{divorced, single}",{tertiary},{1},{0},"{0, 1}","{0, 1}",49
+1559,[24-29],[-69-3],"{admin., entrepreneur, management, student, unemployed}",{single},{tertiary},{1},{0},"{0, 1}","{0, 1}",29
+1560,[30-33],[-67-3],"{admin., entrepreneur, management, services, unemployed}","{divorced, single}",{tertiary},{1},{0},"{0, 1}","{0, 1}",41
+1564,[24-33],[4-41],"{admin., entrepreneur, housemaid, management, student, technician, unemployed}","{divorced, single}",{tertiary},{1},{0},"{0, 1}","{0, 1}",44
+1588,[24-33],[-503-222],{self-employed},{single},{tertiary},{1},{0},"{0, 1}","{0, 1}",25
+1599,[36-48],[-974--85],"{admin., entrepreneur, management, self-employed, technician}",{single},{tertiary},{1},{0},"{0, 1}","{0, 1}",29
+1601,[36-47],[-78-0],"{admin., entrepreneur, management, self-employed, technician, unemployed}",{single},{tertiary},{1},{0},"{0, 1}","{0, 1}",40
+1602,[36-44],[1-47],"{management, technician, unemployed}",{single},{tertiary},{1},{0},"{0, 1}","{0, 1}",25
+1604,[36-48],[-999--42],"{admin., entrepreneur, management, technician, unemployed}",{divorced},{tertiary},{1},{0},"{0, 1}","{0, 1}",33
+1605,[36-48],[0-47],"{admin., entrepreneur, housemaid, management, self-employed, technician}",{divorced},{tertiary},{1},{0},"{0, 1}",{0},36
+1607,[34-37],[48-122],"{admin., management, self-employed, services, technician, unemployed}","{divorced, single}",{tertiary},{1},{0},"{0, 1}","{0, 1}",26
+1619,[34-42],[490-561],"{admin., entrepreneur, management, technician, unemployed}","{divorced, single}",{tertiary},{1},{0},"{0, 1}",{0},31
+1626,[49-54],[-2049-59],"{entrepreneur, management, retired, self-employed, technician}",{divorced},{tertiary},{1},{0},"{0, 1}","{0, 1}",25
+1628,[49-54],[-334-567],"{admin., entrepreneur, management, self-employed, technician, unemployed}",{single},{tertiary},{1},{0},"{0, 1}","{0, 1}",32
+1631,[58-60],[-4057-623],"{entrepreneur, management, retired, technician}","{divorced, single}",{tertiary},{1},{0},"{0, 1}","{0, 1}",28
+1650,[24-28],[1010-1650],"{admin., blue-collar, management, services, student, unemployed}",{single},{tertiary},{1},{0},"{0, 1}","{0, 1}",35
+1701,[24-40],[-1980--109],"{admin., entrepreneur, management, services, technician, unemployed}","{divorced, single}",{tertiary},{1},{1},"{0, 1}","{0, 1}",37
+1703,[25-42],[-103-25],"{admin., entrepreneur, management, self-employed, technician, unemployed}","{divorced, single}",{tertiary},{1},{1},"{0, 1}","{0, 1}",47
+1706,[25-42],[26-109],"{blue-collar, management, technician, unemployed}","{divorced, single}",{tertiary},{1},{1},"{0, 1}","{0, 1}",32
+1707,[25-42],[111-289],"{admin., entrepreneur, management, self-employed, services, technician}","{divorced, single}",{tertiary},{1},{1},"{0, 1}",{0},47
+1712,[33-42],[300-1618],"{entrepreneur, housemaid, management, self-employed, services, technician}","{divorced, single}",{tertiary},{1},{1},"{0, 1}","{0, 1}",48
+1715,[43-59],[-2282-1273],"{admin., entrepreneur, housemaid, management, retired, self-employed, technician, unemployed}","{divorced, single}",{tertiary},{1},{1},"{0, 1}",{0},74
+1720,[26-35],[-1725--632],"{admin., blue-collar, entrepreneur, housemaid, management, self-employed, services, technician, unemployed}",{married},"{primary, secondary, tertiary, unknown}",{1},"{0, 1}","{0, 1}",{0},61
+1731,[25-35],[-627--429],"{admin., blue-collar, entrepreneur, self-employed, technician}",{married},"{secondary, tertiary}",{1},"{0, 1}","{0, 1}","{0, 1}",42
+1732,[24-35],[-428--367],"{admin., blue-collar, entrepreneur, self-employed, technician}",{married},"{secondary, tertiary}",{1},"{0, 1}","{0, 1}","{0, 1}",25
+1734,[22-35],[-366--269],"{admin., blue-collar, entrepreneur, self-employed, technician}",{married},"{secondary, tertiary}",{1},"{0, 1}","{0, 1}",{0},52
+1741,[23-31],[-241--13],"{admin., blue-collar, entrepreneur, self-employed, student, unemployed}",{married},"{secondary, tertiary}",{1},{0},"{0, 1}","{0, 1}",46
+1742,[32-33],[-267--25],"{admin., blue-collar, entrepreneur, self-employed, unemployed}",{married},"{secondary, tertiary}",{1},{0},"{0, 1}","{0, 1}",30
+1743,[23-33],[-266--36],"{admin., blue-collar, entrepreneur, self-employed, unemployed}",{married},"{secondary, tertiary}",{1},{1},"{0, 1}",{0},28
+1749,[24-31],[-11-10],"{admin., blue-collar, entrepreneur, self-employed}",{married},"{secondary, tertiary}",{1},{1},"{0, 1}","{0, 1}",27
+1753,[32-33],[-10-0],{blue-collar},{married},{secondary},{1},"{0, 1}","{0, 1}","{0, 1}",25
+1754,[32-33],[1-10],"{admin., blue-collar, entrepreneur, housemaid, self-employed, unemployed}",{married},"{secondary, tertiary}",{1},"{0, 1}","{0, 1}",{0},28
+1757,[32-33],[-252-5],{technician},{married},"{secondary, tertiary}",{1},"{0, 1}","{0, 1}","{0, 1}",34
+1760,[26-33],[20-27],"{admin., blue-collar, entrepreneur, housemaid, technician, unemployed}",{married},"{secondary, tertiary}",{1},"{0, 1}","{0, 1}","{0, 1}",25
+1763,[34-35],[-259--7],"{blue-collar, entrepreneur, housemaid, self-employed, technician, unemployed}",{married},"{secondary, tertiary}",{1},"{0, 1}","{0, 1}",{0},43
+1766,[34-35],[1-29],"{blue-collar, entrepreneur, housemaid, technician, unemployed}",{married},"{secondary, tertiary}",{1},"{0, 1}","{0, 1}","{0, 1}",36
+1767,[34-35],[-244-19],{admin.},{married},"{secondary, tertiary}",{1},"{0, 1}","{0, 1}","{0, 1}",27
+1770,[25-35],[-559--6],{management},{married},"{secondary, tertiary}",{1},"{0, 1}","{0, 1}","{0, 1}",42
+1774,[34-35],[0-0],{management},{married},"{secondary, tertiary}",{1},"{0, 1}","{0, 1}","{0, 1}",26
+1776,[25-35],[1-11],{management},{married},"{secondary, tertiary}",{1},"{0, 1}","{0, 1}","{0, 1}",37
+1777,[27-35],[12-46],{management},{married},{tertiary},{1},"{0, 1}","{0, 1}","{0, 1}",26
+1780,[24-35],[48-61],"{admin., blue-collar, management, self-employed, unemployed}",{married},"{secondary, tertiary}",{1},"{0, 1}","{0, 1}","{0, 1}",48
+1782,[23-35],[62-78],"{admin., blue-collar, entrepreneur, housemaid, management}",{married},"{secondary, tertiary}",{1},"{0, 1}","{0, 1}","{0, 1}",35
+1792,[24-35],[139-152],"{blue-collar, entrepreneur, management, self-employed, student, unemployed}",{married},"{secondary, tertiary}",{1},"{0, 1}","{0, 1}","{0, 1}",25
+1795,[27-35],[51-94],{technician},{married},"{secondary, tertiary}",{1},"{0, 1}","{0, 1}","{0, 1}",26
+1797,[26-35],[-442-135],"{admin., blue-collar, entrepreneur, management, technician}",{married},{unknown},{1},"{0, 1}","{0, 1}",{0},35
+1805,[25-34],[153-167],"{blue-collar, entrepreneur, management, self-employed, technician, unemployed}",{married},"{secondary, tertiary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",33
+1811,[35-35],[153-233],"{blue-collar, entrepreneur, management, self-employed, technician, unemployed}",{married},"{secondary, tertiary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",25
+1812,[26-35],[243-254],"{blue-collar, housemaid, management, self-employed, technician}",{married},"{secondary, tertiary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",41
+1836,[30-30],[302-501],"{admin., blue-collar, entrepreneur, management, self-employed, technician}",{married},"{secondary, tertiary}",{1},"{0, 1}","{0, 1}","{0, 1}",37
+1850,[31-31],[636-879],"{admin., blue-collar, management, technician}",{married},"{secondary, tertiary}",{1},"{0, 1}","{0, 1}","{0, 1}",32
+1876,[33-35],[860-911],"{admin., blue-collar, management, self-employed, technician}",{married},"{secondary, tertiary}",{1},{0},"{0, 1}","{0, 1}",25
+1877,[33-35],[912-1064],"{admin., blue-collar, entrepreneur, management, self-employed, technician, unemployed}",{married},"{secondary, tertiary}",{1},"{0, 1}","{0, 1}","{0, 1}",46
+1881,[21-27],[-454-33],{services},{married},"{secondary, tertiary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",31
+1885,[28-32],[-509-0],{services},{married},"{secondary, tertiary, unknown}",{1},{0},"{0, 1}","{0, 1}",33
+1886,[33-35],[-538-0],{services},{married},"{secondary, tertiary, unknown}",{1},{0},"{0, 1}","{0, 1}",49
+1887,[28-34],[-489-0],{services},{married},"{secondary, tertiary, unknown}",{1},{1},"{0, 1}",{0},25
+1893,[22-35],[61-128],{services},{married},"{secondary, tertiary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",33
+1903,[32-35],[341-627],{services},{married},"{secondary, tertiary}",{1},"{0, 1}","{0, 1}","{0, 1}",40
+1906,[20-27],[-589-1002],"{admin., blue-collar, housemaid, management, services, unemployed}",{married},{primary},{1},"{0, 1}","{0, 1}","{0, 1}",40
+1909,[28-30],[-518-200],"{admin., blue-collar, entrepreneur, housemaid, services, technician, unemployed}",{married},{primary},{1},"{0, 1}","{0, 1}",{0},77
+1917,[31-35],[-542--3],"{admin., blue-collar, entrepreneur, housemaid, services, unemployed}",{married},{primary},{1},{0},"{0, 1}",{0},36
+1918,[31-35],[-1-4],"{blue-collar, entrepreneur, housemaid, services}",{married},{primary},{1},{0},"{0, 1}","{0, 1}",31
+1919,[31-35],[-537-2],"{admin., blue-collar, housemaid, management}",{married},{primary},{1},{1},"{0, 1}","{0, 1}",32
+1938,[36-38],[-1941--121],"{admin., blue-collar, entrepreneur, housemaid, management, self-employed, services, technician, unemployed}",{married},"{primary, secondary, tertiary, unknown}",{1},"{0, 1}","{0, 1}",{0},146
+1945,[39-43],[-3372--396],"{admin., blue-collar, entrepreneur, management, retired, self-employed, services, technician, unemployed}",{married},"{primary, secondary, tertiary}",{1},{0},"{0, 1}",{0},71
+1946,[44-48],[-1746--395],"{admin., blue-collar, entrepreneur, housemaid, management, self-employed, services, technician, unemployed}",{married},"{primary, secondary, tertiary}",{1},{0},"{0, 1}","{0, 1}",47
+1949,[39-43],[-3058--754],"{admin., blue-collar, management, self-employed, services, technician}",{married},"{primary, secondary, tertiary}",{1},{1},"{0, 1}","{0, 1}",25
+1950,[39-43],[-750--404],"{admin., blue-collar, entrepreneur, housemaid, management, services, technician}",{married},"{primary, secondary, tertiary}",{1},{1},"{0, 1}","{0, 1}",30
+1951,[44-48],[-1854--406],"{admin., blue-collar, housemaid, management, self-employed, services, technician}",{married},"{primary, secondary, tertiary}",{1},{1},"{0, 1}","{0, 1}",31
+1954,[49-52],[-1944--396],"{admin., blue-collar, housemaid, management, self-employed, services, technician, unemployed}",{married},"{primary, secondary, tertiary}",{1},{0},"{0, 1}","{0, 1}",30
+1955,[53-60],[-1818--396],"{admin., blue-collar, entrepreneur, management, retired, self-employed, services, technician}",{married},"{primary, secondary, tertiary}",{1},{0},"{0, 1}","{0, 1}",34
+1956,[49-58],[-3313--437],"{admin., blue-collar, management, retired, self-employed, services, technician}",{married},"{primary, secondary, tertiary}",{1},{1},"{0, 1}",{0},26
+1961,[39-60],[-305--71],"{entrepreneur, management, self-employed, technician}",{married},{tertiary},{1},"{0, 1}","{0, 1}","{0, 1}",35
+1965,[39-49],[-127--75],"{blue-collar, entrepreneur, housemaid, services, unemployed}",{married},{primary},{1},"{0, 1}","{0, 1}","{0, 1}",26
+1966,[50-59],[-299--85],"{blue-collar, entrepreneur, housemaid, management, retired, self-employed}",{married},{primary},{1},"{0, 1}","{0, 1}",{0},29
+1970,[39-45],[-388--192],"{admin., self-employed, services, technician}",{married},{secondary},{1},"{0, 1}","{0, 1}","{0, 1}",43
+1971,[39-45],[-189--72],"{admin., entrepreneur, housemaid, management, retired, services, technician, unemployed}",{married},{secondary},{1},"{0, 1}","{0, 1}","{0, 1}",35
+1972,[39-45],[-376--73],{blue-collar},{married},{secondary},{1},"{0, 1}","{0, 1}",{0},42
+1973,[46-60],[-384--71],"{admin., blue-collar, entrepreneur, management, retired, self-employed, services, technician, unemployed, unknown}",{married},{secondary},{1},"{0, 1}","{0, 1}",{0},98
+1974,[39-60],[-1445--72],"{admin., blue-collar, entrepreneur, management, self-employed, services, technician}",{married},{unknown},{1},"{0, 1}","{0, 1}",{0},33
+1975,[36-60],[-70--24],"{admin., blue-collar, entrepreneur, housemaid, management, retired, self-employed, services, technician, unemployed}",{married},"{primary, secondary, tertiary, unknown}",{1},"{0, 1}","{0, 1}",{0},101
+1988,[37-37],[-21-1],"{admin., housemaid, management, self-employed, technician}",{married},"{primary, secondary, tertiary}",{1},"{0, 1}","{0, 1}","{0, 1}",41
+1992,[39-41],[-18-1],"{admin., housemaid, management, self-employed, technician, unemployed}",{married},"{primary, secondary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",45
+1994,[36-41],[-21-1],{services},{married},"{primary, secondary, tertiary}",{1},"{0, 1}","{0, 1}","{0, 1}",48
+1995,[36-41],[-21-1],{entrepreneur},{married},"{primary, secondary, tertiary}",{1},"{0, 1}","{0, 1}",{0},26
+1997,[36-41],[2-24],"{admin., entrepreneur, housemaid, management, self-employed, services, technician, unemployed}",{married},"{primary, secondary, tertiary, unknown}",{1},"{0, 1}","{0, 1}",{0},81
+2007,[36-39],[54-114],"{admin., entrepreneur, management, services, technician}",{married},"{secondary, unknown}",{1},"{0, 1}","{0, 1}",{0},41
+2024,[37-39],[225-327],"{admin., entrepreneur, housemaid, management, self-employed}",{married},{tertiary},{1},"{0, 1}","{0, 1}","{0, 1}",25
+2028,[40-41],[26-67],"{admin., housemaid, management, self-employed, services, technician}",{married},"{secondary, tertiary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",27
+2043,[36-37],[536-957],"{admin., entrepreneur, housemaid, management, self-employed, services, technician}",{married},"{primary, secondary, unknown}",{1},"{0, 1}","{0, 1}",{0},60
+2057,[40-41],[542-917],"{admin., housemaid, management, technician}",{married},{tertiary},{1},"{0, 1}","{0, 1}","{0, 1}",30
+2071,[42-47],[-14-0],"{admin., entrepreneur, housemaid, management, self-employed, services, technician, unemployed, unknown}",{married},"{primary, tertiary, unknown}",{1},"{0, 1}","{0, 1}",{0},66
+2073,[42-44],[-22-0],"{admin., entrepreneur, management, self-employed, services, technician, unemployed}",{married},{secondary},{1},"{0, 1}","{0, 1}","{0, 1}",46
+2076,[48-49],[-22-0],"{admin., entrepreneur, housemaid, management, self-employed, services, technician, unemployed}",{married},"{primary, secondary, tertiary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",39
+2080,[42-53],[1-4],"{admin., entrepreneur, housemaid, management, self-employed, services, technician, unemployed}",{married},"{primary, secondary, tertiary}",{1},"{0, 1}","{0, 1}","{0, 1}",30
+2082,[42-50],[5-69],"{admin., entrepreneur, housemaid, management, self-employed, services, technician, unemployed}",{married},"{primary, secondary, tertiary, unknown}",{1},"{0, 1}","{0, 1}",{0},136
+2083,[51-53],[5-58],"{admin., entrepreneur, housemaid, management, self-employed, services, technician, unemployed}",{married},"{primary, secondary, tertiary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",36
+2091,[54-55],[-14-8],"{admin., entrepreneur, housemaid, management, self-employed, services, technician}",{married},"{primary, secondary, tertiary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",25
+2093,[42-55],[146-163],"{admin., entrepreneur, management, self-employed, services, technician, unemployed}",{married},"{primary, secondary, tertiary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",27
+2108,[42-45],[227-331],"{admin., entrepreneur, housemaid, self-employed, services, technician, unemployed}",{married},"{primary, secondary, tertiary, unknown}",{1},"{0, 1}","{0, 1}",{0},73
+2114,[42-57],[332-348],"{admin., entrepreneur, housemaid, self-employed, services, technician, unknown}",{married},"{primary, secondary, tertiary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",26
+2117,[42-48],[226-365],{management},{married},"{primary, secondary, tertiary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",43
+2133,[45-50],[523-579],"{admin., entrepreneur, self-employed, technician, unemployed}",{married},"{primary, secondary, tertiary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",25
+2142,[51-55],[383-580],"{admin., entrepreneur, housemaid, management, self-employed, services, technician, unemployed}",{married},"{primary, secondary, tertiary, unknown}",{1},"{0, 1}","{0, 1}",{0},102
+2151,[42-57],[892-960],"{admin., entrepreneur, management, self-employed, services, technician, unemployed}",{married},"{primary, secondary, tertiary, unknown}",{1},"{0, 1}","{0, 1}",{0},46
+2169,[57-60],[0-662],{retired},{married},"{secondary, tertiary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",46
+2170,[39-60],[674-1066],{retired},{married},"{secondary, tertiary}",{1},"{0, 1}","{0, 1}",{0},28
+2177,[40-40],[-22-46],{blue-collar},{married},"{primary, secondary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",26
+2178,[41-50],[-19-48],{blue-collar},{married},"{primary, secondary, tertiary, unknown}",{1},"{0, 1}","{0, 1}",{0},151
+2180,[51-59],[-19-0],{blue-collar},{married},"{primary, secondary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",30
+2181,[51-60],[2-46],{blue-collar},{married},"{primary, secondary, unknown}",{1},"{0, 1}","{0, 1}",{0},36
+2206,[39-41],[193-459],{blue-collar},{married},"{secondary, tertiary, unknown}",{1},"{0, 1}","{0, 1}",{0},68
+2214,[42-43],[54-333],{blue-collar},{married},"{secondary, unknown}",{1},"{0, 1}","{0, 1}",{0},37
+2216,[44-47],[51-182],{blue-collar},{married},"{secondary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",50
+2224,[48-54],[50-403],{blue-collar},{married},"{secondary, tertiary, unknown}",{1},"{0, 1}","{0, 1}",{0},83
+2247,[41-56],[336-369],{blue-collar},{married},{primary},{1},{0},"{0, 1}","{0, 1}",25
+2250,[39-50],[370-660],{blue-collar},{married},{primary},{1},"{0, 1}","{0, 1}",{0},152
+2369,[52-59],[1154-1378],"{admin., blue-collar, entrepreneur, housemaid, management, retired, self-employed, services, technician, unemployed}",{married},"{secondary, tertiary, unknown}",{1},{0},"{0, 1}",{0},61
+2420,[46-54],[4904-5249],"{admin., blue-collar, entrepreneur, housemaid, management, retired}",{married},"{primary, secondary, tertiary}",{1},{0},"{0, 1}","{0, 1}",25
+2485,[51-60],[1105-2160],"{admin., entrepreneur, housemaid, retired, services, technician, unemployed}",{married},"{primary, secondary, tertiary, unknown}",{1},{1},"{0, 1}","{0, 1}",35
+2489,[28-60],[5517-25204],"{admin., entrepreneur, housemaid, retired, self-employed, services, technician}",{married},"{primary, secondary, tertiary}",{1},{1},"{0, 1}","{0, 1}",44
+2492,[26-41],[1101-1570],{blue-collar},{married},"{primary, secondary, unknown}",{1},{1},"{0, 1}","{0, 1}",40
+2503,[61-71],[-156-1515],"{admin., blue-collar, management, retired, self-employed, technician}","{divorced, married}","{primary, secondary, tertiary, unknown}",{1},"{0, 1}","{0, 1}","{0, 1}",42
